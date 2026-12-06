@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /dev/backups/dev_notes.html

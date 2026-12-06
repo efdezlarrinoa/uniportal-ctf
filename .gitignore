@@ -1,0 +1,14 @@
+# Restos de resolución / pruebas
+*.state
+req.txt
+token.txt
+*.secrets.list
+jwt.secrets.list
+
+# Instaladores y binarios pesados
+*.deb
+*.zip
+
+# Sistema
+.DS_Store
+Thumbs.db

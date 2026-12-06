@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  web:
+    build: ./web
+    ports:
+      - "127.0.0.1:8080:80"
+    volumes:
+      - ./web:/var/www/html
+    networks:
+      - red-universidad
+    depends_on:
+      - db
+    restart: always
+
+  db:
+    image: mysql:5.7
+    environment:
+      MYSQL_ROOT_PASSWORD: root_password_secreta
+      MYSQL_DATABASE: uniportal_db
+      MYSQL_USER: uni_user
+      MYSQL_PASSWORD: uni_password
+    volumes:
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
+    networks:
+      - red-universidad
+    restart: always
+
+networks:
+  red-universidad:
+    driver: bridge

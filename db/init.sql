@@ -55,16 +55,16 @@ INSERT INTO departamentos (nombre) VALUES ('Ingeniería Informática'), ('Matem�
 
 -- Profesor activo (objetivo de la inyección SQL)
 INSERT INTO profesores (uuid, email, password, nombre, rol_id, departamento_id) 
-VALUES (UUID(), 'agomez@uni-htb.local', 'PwoassrdSuperSegura123!', 'Dr. Arturo Gómez', 1, 3);
+VALUES (UUID(), 'agomez@uniportal.local', 'PwoassrdSuperSegura123!', 'Dr. Arturo Gómez', 1, 3);
 
 -- Ex-profesor (el que el alumno suplantará con el JWT)
 INSERT INTO profesores (uuid, email, password, nombre, rol_id, departamento_id) 
-VALUES ('550e8400-e29b-41d4-a716-446655440000', 'exprofesor@uni-htb.local', 'desactivado', 'Hector Vargas', 2, 1);
+VALUES ('550e8400-e29b-41d4-a716-446655440000', 'exprofesor@uniportal.local', 'desactivado', 'Hector Vargas', 2, 1);
 
 INSERT INTO alumnos (uuid, expediente, nombre, email, password, fecha_matricula) VALUES 
-(UUID(), 'EXP-2023-001', 'Enrique Pastor', 'epastor@alumnos.uni-htb.local', 'Alumno123!', '2023-09-01'),
-(UUID(), 'EXP-2023-002', 'María Garcés', 'mgarces@alumnos.uni-htb.local', 'Alumno123!', '2023-09-01'),
-(UUID(), 'EXP-2023-003', 'Javier López', 'jlopez@alumnos.uni-htb.local', 'Alumno123!', '2023-09-01');
+(UUID(), 'EXP-2023-001', 'Enrique Pastor', 'epastor@alumnos.uniportal.local', 'Alumno123!', '2023-09-01'),
+(UUID(), 'EXP-2023-002', 'María Garcés', 'mgarces@alumnos.uniportal.local', 'Alumno123!', '2023-09-01'),
+(UUID(), 'EXP-2023-003', 'Javier López', 'jlopez@alumnos.uniportal.local', 'Alumno123!', '2023-09-01');
 
 INSERT INTO asignaturas (codigo, nombre, creditos) VALUES 
 ('INF-101', 'Sistemas Microinformáticos y Redes', 6),
